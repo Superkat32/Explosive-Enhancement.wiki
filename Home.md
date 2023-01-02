@@ -8,7 +8,7 @@ There are currently three particles that make up the explosion animation. You ca
 
 #### Showcase
 
-![bigExplosion](https://user-images.githubusercontent.com/89557012/210187504-2b3030c8-1610-46b2-a2ce-19c1d0d336cb.gif)
+![explosion](https://user-images.githubusercontent.com/89557012/210188072-5a71b2b3-bd9e-4d98-b3a0-04084daa5dc3.gif)
 
 ### The Particles
 
