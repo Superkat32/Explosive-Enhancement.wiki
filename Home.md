@@ -1,38 +1,64 @@
 # Welcome to the Explosive Enhancement Wiki!
 
+## Modrinth
+This is the only official download for Explosive Enhancement
+https://modrinth.com/mod/explosive-enhancement
+
 ## Here, you can find some information about Explosive Enhancement.
 
 ### Explosion Animations
+There are multiple particles which make up the enhanced explosion. You can enable/disable each particle to your liking. You can also enable/disable the special under water explosions if you wish. Here is a quick rundown of each particle, for both the on land and underwater explosion.
 
-There are currently three particles that make up the explosion animation. You can also enable or disable the default explosion animation. If enabled, you can add it to the new particles, for a fourth particle.
+#### Quick Showcase
 
-#### Showcase
+![enhancedAnimation](https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/fc693f2c-faaa-419d-a2cb-8592870681f0)
 
-![explosion](https://user-images.githubusercontent.com/89557012/210188072-5a71b2b3-bd9e-4d98-b3a0-04084daa5dc3.gif)
+### The Particles
+Note: Explosive Enhancement v1.1 overhauled the names of the particles.
+
+#### Fireball
+The fireball particle is a large orange, vertical circle.
+
+![fireball](https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/f47a7041-68b8-478c-acfd-49c520edaf95)
+
+#### Blastwave
+The blastwave particle is a large orange, horizontal circle.
+
+![blastwave](https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/f4c14666-fee8-49c6-8457-c696ee79c412)
+
+#### Mushroom Cloud
+Smoke that is in the shape of a mushroom.
+
+![mushroomcloud](https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/f001f16f-55c9-420b-bb98-5f3310eece57)
+
+### Underwater Animation
+As of Explosive Enhancement v1.1+, any explosions that occur underwater have a special effect.
+
+### Quick Showcase
+
+![underwaterExplosion](https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/17522e42-c468-46e6-80d1-3d11d7cfdb65)
 
 ### The Particles
 
-#### The Boom Particle
+#### Shockwave
+The shockwave particle is a vertical circle with a hint of blue.
 
-The boom particle is the huge circle which is flat on the ground.
+![shockwave](https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/83b5212e-154e-4adb-b1fa-46fd0d127e7f)
 
-![boomParticle](https://user-images.githubusercontent.com/89557012/210187511-c82ed8a0-c1a7-423d-a9c1-661b2a176b35.gif)
+#### Underwater Blastwave
+The underwater blastwave particle is a large blue-ish horizontal circle.
 
-#### The Big Explosion Particle
+![underwaterBlastwave](https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/ab3afea9-b085-48e5-8dd0-9041cc9f971d)
 
-The big explosion is the big circle which appears when an explosion happens.
+#### Bubbles
+You can choose the amount of bubbles that appear. If you wish to disable them, you can set the bubble amount to 0.
 
-![bigExplosion](https://user-images.githubusercontent.com/89557012/210187515-e229582f-eaac-4768-8b9c-31225f006ee6.gif)
-
-#### The Lingering Smoke Particles
-
-The lingering smoke particles are in the shape of a mushroom cloud.
-
-![lingeringSmoke](https://user-images.githubusercontent.com/89557012/210187520-4bb50828-c627-4f80-b76c-2a8b34aeb6d3.gif)
+![highBubbles](https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/e662aede-8312-4953-9723-85836ae861da)
 
 ### The Config
+The config allows you to enable/disable anything and everything at the click of a button!
 
-![config](https://user-images.githubusercontent.com/89557012/210187441-b800296f-9f7e-4d46-919c-8b62f3ed5da4.png)
+![config](https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/7ad3617a-8e6e-48e3-827d-789682ad4ad9)
 
 
 
