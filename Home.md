@@ -116,9 +116,9 @@ The config allows you to enable/disable anything and everything at the click of 
 <details>
   <summary>Config</summary>
 
-_ Note: The config shown is for Minecraft versions 1.19.4+, and Explosive Enhancement version 1.2. _  
+_Note: The config shown is for Minecraft versions 1.19.4+, and Explosive Enhancement version 1.2. It may look different if you use a different Minecraft or Explosive Enhancement version._  
 
-  https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/82a22571-6afc-4180-9864-d930f45c7fae
+https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/375f02df-cdfd-4f9b-936d-8bfdf75be5e9
   
 </details>
 
