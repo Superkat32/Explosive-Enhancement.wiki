@@ -9,6 +9,46 @@ The API isn't too complex, having just one method to call the effect. There are 
 ExplosiveApi.spawnParticles(World world, double x, double y, double z, float power, boolean isUnderWater, boolean didDestroyBlocks, boolean isImportant)
 ```
 
+**You must remember** that Explosive Enhancement is a client-side mod, meaning that trying to spawn the particles using a `ServerWorld` won't work. If you can't access a `World` in your method, then using `MinecraftClient.getInstance().world` will work.
+
+## Gradle
+You will need to have Explosive Enhancement in your `build.gradle` and `gradle.properties` files.
+
+### `build.gradle`
+```language-groovy
+repositories {
+ [...]
+ ADD ME!
+}
+
+dependencies {
+ [...]
+ ADD ME!
+}
+```
+
+### `gradle.properties`
+```language-groovy
+ee_version=[version]
+```
+
+Replace `[version]` with the latest version of Explosive Enhancement for the correct Minecraft version.
+
+<details>
+
+<summary>Explosive Enhancement versions</summary>
+
+#### 1.20.0-1.20.1
+`ADD ME!`
+#### 1.19.4
+`ADD ME!`
+#### 1.19.3
+`ADD ME!`
+#### 1.19.2
+`ADD ME!`
+
+</details>
+
 ## The Spawn Particles Method
 The `ExplosiveApi.spawnParticles` method is the main method to spawn Explosive Enhancement's effect. This method has multiple parameters, which are listed here.
 ```java
@@ -23,26 +63,4 @@ ExplosiveApi.spawnParticles(
   boolean isImportant //If true, the particle will render from far distances despite the user's config option choice
 )
 ```
-The `isImportant` parameter needs a little bit more explaining. If false, the user's config option will be used instead(disabled by default). However, if true, the particle will render from far away even if the user's config option is disabled. **This should be used wisely!** It is best to use it for bigger explosions typically viewed from very far away. Too many important explosion effects could cause lag depending on the user's hardware(though, a few won't really hurt).
-
-# Actually Using the API
-Okay, we've learned a bit about the API's main method, so let's use it! The exact way you get some variables, like the world, x, y, z, and power will depend on where you are calling the method.
-
-## Gradle
-You will need to have Explosive Enhancement in your `build.gradle` and `gradle.properties` files.
-
-`build.gradle`
-```language-groovy
-ADD ME!!
-```
-
-`gradle.properties`
-```language-groovy
-ADD ME!!
-```
-Replace the version with the latest Explosive Enhancement version, which can be found [here](https://modrinth.com/mod/explosive-enhancement/versions).
-
-## Calling the Method
-We've already discussed the method, and we're ready to call it. Depending on where you call the API method, some parameters may look different. For example, the `world`, `x`, `y`, `z`, and `power` parameters may look different.
-
-TODO: Finish this
+The `isImportant` parameter needs a little bit more explaining. If false, the user's config option will be used instead(disabled by default). However, if true, that specific effect will render from far away even if the user's config option is disabled. **This should be used wisely!** It is best to use it for bigger explosions typically viewed from very far away. Too many important explosion effects could cause lag depending on the user's hardware(though, a few won't really hurt).
