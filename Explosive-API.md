@@ -9,7 +9,7 @@ The API isn't too complex, having just one method to call the effect. There are 
 ExplosiveApi.spawnParticles(World world, double x, double y, double z, float power, boolean isUnderWater, boolean didDestroyBlocks, boolean isImportant)
 ```
 
-**You must remember** that Explosive Enhancement is a client-side mod, meaning that trying to spawn the particles using a `ServerWorld` won't work. If you can't access a `World` in your method, then using `MinecraftClient.getInstance().world` will work.
+**IMPORTANT NOTE:** Explosive Enhancement is a client-side mod, meaning that any calls of the API must be done client-side! If you can't reliably call the API client-side, you could also try sending a packet including the API call. This page does not cover that, however, see the "EE As An Optional Dependency" section for how to ensure that your mod doesn't accidentally hard depend on EE.
 
 ## Gradle
 You will need to have Explosive Enhancement in your `build.gradle` and `gradle.properties` files.
@@ -64,6 +64,10 @@ ExplosiveApi.spawnParticles(
 )
 ```
 
+<details>
+
+<summary> <h2> Parameters </h2> </summary>
+
 ### World, x, y, and z
 
 Typically, the world, x, y, and z is determined by methods that you call from your class. For example, methods to get the world, x, y, and z normally look something like this: `this.getWorld(), this.getX(), this.getY(), this.getZ()`. Most of the time, calling the spawn particles method will have these methods in place of the first few variables.
@@ -98,3 +102,33 @@ The `didDestroyBlocks` boolean is used to determine which vanilla Minecraft effe
 
 ### isImportant
 The `isImportant` boolean is used to determine if the particles should be shown from farther away or not. If true, that specific effect will render from far away AND on lower particle settings. If false, the user's config option will be used instead(disabled by default). **This should be used wisely!** It is best to use it for bigger explosions typically viewed from very far away. Too many important explosion effects could cause lag depending on the user's hardware(though, a few won't really hurt).
+
+</details>
+
+## EE As An Optional Dependency
+Ensuring that Explosive Enhancement doesn't accidentally become a required dependency is probably something you want to care about. The easiest way to do this is to have a compat class with a method which calls the ExplosiveApi method. This compat class will only be called if the `if(FabricLoader.getInstance().isModLoaded("explosiveenhancement"))` statement is passed.
+
+Example here.
+```java
+public class MyClass {
+  ...
+  public void myMethod() {
+    ...
+    if(FabricLoader.getInstance().isModLoaded("explosiveenhancement")) {
+      boolean isUnderwater = [determine if underwater here];
+      boolean didDestroyBlocks = [determine if blocks were broken here];
+      ExplosiveCompat.spawnParticles(world, pos.x, pos.y, pos.z, power, isUnderwater, didDestroyBlocks);
+    }
+    ...
+  }
+  ...
+}
+```
+Your ExplosiveCompat class, recommended to be placed in a `compat` package(if you have one already, otherwise, consider making one).
+```java
+public class ExplosiveCompat {
+  public static void spawnParticles(World world, double x, double y, double z, float power, boolean isUnderwater, boolean didDestroyBlocks) {
+    ExplosiveApi.spawnParticles(world, x, y, z, power, isUnderwater, didDestroyBlocks);
+  }
+}
+```
