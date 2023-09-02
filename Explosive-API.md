@@ -1,8 +1,11 @@
-# 🚧 🛠️ This page is WIP! ⚙💾 It exists to save my current work on it!
+# ⚙️ ⛏️ API is still new! There may be issues!
+## If you find any issues, please submit an issue!
 # Welcome to the Explosive API Wiki!
 
 As of Explosive Enhancement version 1.2.1, there is an API available for developers to use.  
 You can find information about how to spawn Explosive Enhancement's effect with your own mod! The effect will respect the user's config, meaning if they have a particle turned off, the effect spawned from your mod using EE's API will not show that particle.
+
+If you experience any issues, or found a bug, please submit an issue! 
 ## Quick Start
 The API isn't too complex, having just one method to call the effect. There are also a couple of overflow methods to allow for easier code readability. This is what the main method looks like incase you are wondering. You can learn how to use it if you continue reading.  
 ```java
@@ -12,18 +15,20 @@ ExplosiveApi.spawnParticles(World world, double x, double y, double z, float pow
 **IMPORTANT NOTE:** Explosive Enhancement is a client-side mod, meaning that any calls of the API must be done client-side! If you can't reliably call the API client-side, you could try sending a packet including the API call. This page does not cover that, however, see the [EE As An Optional Dependency](https://github.com/Superkat32/Explosive-Enhancement/wiki/Explosive-API#ee-as-an-optional-dependency) section for how to ensure that your mod doesn't accidentally hard depend on EE.
 
 ## Gradle
-You will need to have Explosive Enhancement in your `build.gradle` and `gradle.properties` files.
+You will need to have Explosive Enhancement in your `build.gradle` and `gradle.properties` files. This is done through Modrinth's built-in Maven.
 
 ### `build.gradle`
 ```language-groovy
 repositories {
  [...]
- ADD ME!
+ maven {
+  url = "https://api.modrinth.com/maven"
+ }
 }
 
 dependencies {
  [...]
- ADD ME!
+ modApi("maven.modrinth:explosive-enhancement:${project.ee_version}")
 }
 ```
 
@@ -39,14 +44,21 @@ Replace `[version]` with the latest version of Explosive Enhancement for the cor
 <summary>Explosive Enhancement versions</summary>
 
 #### 1.20.0-1.20.1
-`ADD ME!`
+```language-groovy
+ee_version=1.2.1-1.20.x
+```
 #### 1.19.4
-`ADD ME!`
+```language-groovy
+ee_version=1.2.1-1.19.4
+```
 #### 1.19.3
-`ADD ME!`
+```language-groovy
+ee_version=1.2.1-1.19.3
+```
 #### 1.19.2
-`ADD ME!`
-
+```language-groovy
+ee_version=1.2.1-1.19.2
+```
 </details>
 
 ## The Spawn Particles Method
