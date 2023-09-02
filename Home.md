@@ -110,15 +110,36 @@ https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/0ceb5eac-70d
   
 </details>
 
+### Extra
+You can enable an option to attempt to render the explosions from further away AND on lower particle settings. If you are experiencing some lag issues in general, it is recommended to keep this option turned off.
+
+Having this option enabled will render the explosion particles from roughly twice as far(31 blocks to 63 blocks). Enabling this option will also render the explosion effect on lower particle settings. 
+
+<details>
+  <summary>Always Show - Disabled</summary>
+
+https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/832fc1ec-4c0b-4972-942e-526ae3735d05
+  
+</details>
+
+<details>
+  <summary>Always Show - Enabled </summary>
+
+https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/5a7d00ca-6b59-4501-9f9a-1dd47a126dc0
+  
+</details>
+
+
+
 ### The Config
 The config allows you to enable/disable anything and everything at the click of a button!
 
 <details>
   <summary>Config</summary>
 
-_Note: The config shown is for Minecraft versions 1.19.4+, and Explosive Enhancement version 1.2. It may look different if you use a different Minecraft or Explosive Enhancement version._  
+_Note: The config shown is for Minecraft versions 1.19.4+, and Explosive Enhancement version 1.2.1. It may look different if you use a different Minecraft or Explosive Enhancement version._  
 
-https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/41cfe387-8227-4b07-be67-e41c38e71837
+https://github.com/Superkat32/Explosive-Enhancement/assets/89557012/ad7f92e5-1354-4f1c-99c9-d5b40dadbbd8
 
 </details>
 
