@@ -9,7 +9,7 @@ The API isn't too complex, having just one method to call the effect. There are 
 ExplosiveApi.spawnParticles(World world, double x, double y, double z, float power, boolean isUnderWater, boolean didDestroyBlocks, boolean isImportant)
 ```
 
-**IMPORTANT NOTE:** Explosive Enhancement is a client-side mod, meaning that any calls of the API must be done client-side! If you can't reliably call the API client-side, you could also try sending a packet including the API call. This page does not cover that, however, see the "EE As An Optional Dependency" section for how to ensure that your mod doesn't accidentally hard depend on EE.
+**IMPORTANT NOTE:** Explosive Enhancement is a client-side mod, meaning that any calls of the API must be done client-side! If you can't reliably call the API client-side, you could try sending a packet including the API call. This page does not cover that, however, see the [EE As An Optional Dependency](https://github.com/Superkat32/Explosive-Enhancement/wiki/Explosive-API#ee-as-an-optional-dependency) section for how to ensure that your mod doesn't accidentally hard depend on EE.
 
 ## Gradle
 You will need to have Explosive Enhancement in your `build.gradle` and `gradle.properties` files.
@@ -63,6 +63,7 @@ ExplosiveApi.spawnParticles(
   boolean isImportant //If true, the particle will render from far distances despite the user's config option choice
 )
 ```
+**This method exclusively spawns particles! The sound will not be included!**
 
 <details>
 
